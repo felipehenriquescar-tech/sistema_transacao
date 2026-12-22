@@ -1,0 +1,6 @@
+node_modules/
+saldobd/simulacao.json
+saldobd/simulacao.json.tmp
+.env
+.env.*
+!.env.example

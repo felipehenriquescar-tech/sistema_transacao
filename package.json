@@ -1,0 +1,23 @@
+{
+  "name": "usando_node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "init-db": "node iniciar-banco.js",
+    "test": "node --test testes/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
